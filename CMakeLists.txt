@@ -3,4 +3,5 @@ project(Sorting)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(Sorting main.cpp)
+add_executable(Sorting main.cpp
+main.cpp)
